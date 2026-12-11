@@ -1,31 +1,42 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--  ROHIT KUMAR — GITHUB PROFILE README                                    -->
-<!--  Theme: Cosmic Blue · Cyan · Violet (#030610 / #3877FF / #25D9FF / #985CFF) -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--  ROHIT KUMAR — COSMIC GITHUB PROFILE                                        -->
+<!--  Palette: Deep Space (#060B19) · Electric Cyan (#25D9FF) · Royal (#3877FF)  -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- Animated Cosmic Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030610,45:3877FF,100:25D9FF&height=210&section=header&text=Rohit%20Kumar&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20Trainee%20%40%20Techugo%20%7C%20MERN%20Stack%20%26%20Full-Stack%20Engineer&descAlignY=58&descSize=16" alt="Rohit Kumar Header" />
+<!-- Cosmic Venom Header Banner (No special XML-breaking characters) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:060B19,50:1D4ED8,100:25D9FF&height=220&section=header&text=ROHIT%20KUMAR&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20Trainee%20%40%20Techugo%20%7C%20Full-Stack%20MERN%20Engineer&descAlignY=64&descSize=16&descColor=25D9FF&fontFamily=JetBrains+Mono&animation=fadeIn" alt="Rohit Kumar - Software Developer Trainee at Techugo" />
 
-<!-- Dynamic Typing Tagline -->
+<!-- Animated Terminal Typing Bar -->
 <a href="https://github.com/rohit221952">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=25D9FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Software+Developer+Trainee+%40+Techugo+(Joined+Oct+2026);Full-Stack+MERN+Engineer+%E2%80%A2+React+%E2%80%A2+Node+%E2%80%A2+MongoDB;Building+AI-Powered+Web+Apps+%26+Scalable+REST+APIs;B.Tech+CSE+'25+%E2%80%A2+Ex-WordPress+%26+Technical+SEO+Executive" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=850&color=25D9FF&background=060B19&center=true&vCenter=true&width=760&height=45&lines=const+role+%3D+%22Software+Developer+Trainee+%40+Techugo%22%3B;const+stack+%3D+%5B%22React%22%2C+%22Next.js%22%2C+%22Node.js%22%2C+%22MongoDB%22%5D%3B;const+focus+%3D+%22Full-Stack+Engineering+%2B+AI+Integration%22%3B;const+edge+%3D+%2290%2B+Lighthouse+%E2%80%A2+Technical+SEO+%E2%80%A2+Clean+APIs%22%3B" alt="Rohit Kumar Role and Tech Stack" />
 </a>
 
 <br/>
 
-<!-- Quick Status & Social Badges -->
+<!-- Identity & Credentials Strip -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=rohit221952&style=for-the-badge&color=0B1221&labelColor=3877FF&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Role-Software_Developer_Trainee_%40_Techugo-060B19?style=flat-square&labelColor=0F172A&color=25D9FF" alt="Techugo" />
+  <img src="https://img.shields.io/badge/Degree-B.Tech_CSE_(2025)-060B19?style=flat-square&labelColor=0F172A&color=3877FF" alt="B.Tech CSE" />
+  <img src="https://img.shields.io/badge/University-KIT_Kanpur-060B19?style=flat-square&labelColor=0F172A&color=985CFF" alt="KIT Kanpur" />
+  <img src="https://img.shields.io/badge/Location-Noida_%2F_Kanpur%2C_India-060B19?style=flat-square&labelColor=0F172A&color=25D9FF" alt="India" />
+  <img src="https://komarev.com/ghpvc/?username=rohit221952&style=flat-square&color=3877FF&labelColor=0F172A&label=Views" alt="Profile Views" />
+</p>
+
+<!-- Primary Social Action Buttons -->
+<p>
+  <a href="https://github.com/rohit221952/rohit-portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-060B19?style=for-the-badge&logo=vercel&logoColor=25D9FF&labelColor=0F172A&color=25D9FF" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/rohitkumar88966/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-060B19?style=for-the-badge&logo=linkedin&logoColor=3877FF&labelColor=0F172A&color=3877FF" alt="LinkedIn" />
   </a>
   <a href="mailto:rohitkumar10eng@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-060B19?style=for-the-badge&logo=gmail&logoColor=25D9FF&labelColor=0F172A&color=25D9FF" alt="Email" />
   </a>
-  <a href="https://github.com/rohit221952/rohit-portfolio" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio_Repo-25D9FF?style=for-the-badge&logo=vercel&logoColor=030610" alt="Portfolio" />
+  <a href="https://github.com/rohit221952?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Repositories-060B19?style=for-the-badge&logo=github&logoColor=985CFF&labelColor=0F172A&color=985CFF" alt="GitHub" />
   </a>
 </p>
 
@@ -35,162 +46,230 @@
 
 ### `01` · About Me
 
+Software Engineer currently working as a **Software Developer Trainee at Techugo** (joined **21 October 2026**), contributing to production web and application products within an agile engineering team. Equipped with a **B.Tech in Computer Science & Engineering** and full-stack **MERN** training from **QSpiders, Noida**, I build responsive React/Next.js interfaces, secure JWT-authenticated REST APIs, and AI-powered applications — backed by real-world experience in **WordPress CMS**, **Technical SEO**, and **performance analytics**.
+
 ```ts
-const rohitKumar = {
-  role: "Software Developer Trainee",
-  company: "Techugo (Noida, India)",
-  joined: "21 October 2026",
-  education: "B.Tech in Computer Science & Engineering — KIT, Kanpur (2025)",
-  certification: "Full Stack Web Development — QSpiders, Noida (2026)",
-  priorExperience: "WordPress Developer & SEO Executive @ True Technologies",
-  coreStack: ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "Python"],
-  currentlyBuilding: [
-    "Production web & app features in an agile engineering team",
-    "AI-integrated full-stack applications & clean RESTful architectures"
-  ],
-  interests: ["Reading Tech Architecture Books", "Learning New Tech", "Exploring Nature"],
-  collaborateOn: "Full-Stack MERN Apps · Open Source · Tech Discussions"
+export const rohitProfile = {
+  currentRole: "Software Developer Trainee",
+  company:     "Techugo (Noida, India)",
+  joinedOn:    "21 Oct 2026",
+  education:   "B.Tech CSE — Kanpur Institute of Technology (2025)",
+  certified:   "Full Stack Web Development — QSpiders, Noida (2026)",
+  coreStack:   ["JavaScript (ES6+)", "React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "Python"],
+  aiAndGrowth: ["OpenAI API", "Google Gemini AI", "WordPress", "Technical SEO", "GA4 / Search Console"],
+  hobbies:     ["Reading Tech Books", "Exploring New Frameworks", "Nature Walks"],
+  openTo:      ["Tech Discussions", "Open-Source Collaboration", "Networking"]
 };
 ```
 
-- 🔭 Currently working as a **Software Developer Trainee at Techugo**, shipping responsive UI components and RESTful APIs in an agile sprint workflow.
-- 🧠 Strong foundation in **MERN Stack**, **JWT authentication**, **Redux Toolkit**, and **MongoDB/Mongoose** data modeling.
-- 🌐 Backed by real-world production experience in **WordPress CMS**, **Technical & On-Page SEO**, **Core Web Vitals**, and **GA4 / Search Console** analytics.
-- 🤝 Always happy to connect for **networking, code reviews, and full-stack collaborations** → [`rohitkumar10eng@gmail.com`](mailto:rohitkumar10eng@gmail.com)
-
----
-
-### `02` · Tech Stack & Engineering Arsenal
-
 <div align="center">
 
-<!-- Visual Icon Strip -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,ts,tailwind,html,css,nodejs,express,mongodb,mysql,python,wordpress,git,github,postman,vscode,vercel,netlify&perline=10" alt="Tech Stack Icons" />
-</a>
+| 🚀 Production Projects | 🔐 RESTful Endpoints | ⚡ Lighthouse Score | 📈 SEO Content Managed |
+| :---: | :---: | :---: | :---: |
+| **4+ Live Platforms** | **10+ Secured APIs** | **90+ Performance** | **92+ Published Posts** |
 
 </div>
 
+---
+
+### `02` · Tech Stack
+
+<div align="center">
+
+**Core Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,mysql&theme=dark" alt="Languages" />
+
+<br/><br/>
+
+**Frontend Engineering**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,vite&theme=dark" alt="Frontend" />
+
+<br/><br/>
+
+**Backend, Databases & CMS**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,wordpress&theme=dark" alt="Backend and Databases" />
+
+<br/><br/>
+
+**DevTools & Cloud Deployment**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,vercel,netlify&theme=dark" alt="Tools" />
+
+<br/><br/>
+
+<!-- Specialized Stack Not Covered by Icon Grid -->
+<img src="https://img.shields.io/badge/JWT_Auth-060B19?style=flat-square&logo=jsonwebtokens&logoColor=FB015B&color=3877FF" alt="JWT" />
+<img src="https://img.shields.io/badge/Mongoose-060B19?style=flat-square&logo=mongoose&logoColor=FF5555&color=3877FF" alt="Mongoose" />
+<img src="https://img.shields.io/badge/OpenAI_API-060B19?style=flat-square&logo=openai&logoColor=25D9FF&color=25D9FF" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Google_Gemini_AI-060B19?style=flat-square&logo=googlegemini&logoColor=25D9FF&color=25D9FF" alt="Gemini" />
+<img src="https://img.shields.io/badge/Clerk_Auth-060B19?style=flat-square&logo=clerk&logoColor=985CFF&color=985CFF" alt="Clerk" />
+<img src="https://img.shields.io/badge/Elementor_%26_Astra-060B19?style=flat-square&logo=elementor&logoColor=FF7BE5&color=985CFF" alt="Elementor" />
+<img src="https://img.shields.io/badge/Google_Analytics_4-060B19?style=flat-square&logo=googleanalytics&logoColor=F9AB00&color=3877FF" alt="GA4" />
+<img src="https://img.shields.io/badge/Search_Console-060B19?style=flat-square&logo=googlesearchconsole&logoColor=4285F4&color=3877FF" alt="GSC" />
+
+</div>
+
+---
+
+### `03` · Engineering Expertise Matrix
+
+| Domain | Proficiency | Core Capabilities |
+| :--- | :---: | :--- |
+| **Frontend Engineering** | `▰▰▰▰▰` | React.js, Next.js, Redux Toolkit, Tailwind CSS, Figma-to-UI, Code Splitting & Lazy Loading |
+| **Backend & REST APIs** | `▰▰▰▰▱` | Node.js, Express.js, JWT Auth, bcrypt, Protected Route Middleware, API Testing (Postman) |
+| **AI / LLM Integration** | `▰▰▰▰▱` | OpenAI API, Google Gemini AI, Clerk Auth, prompt-to-visual pipelines & credit state tracking |
+| **Databases & Modeling** | `▰▰▰▰▱` | MongoDB, Mongoose Schema Design, MySQL, normalized relational & document modeling |
+| **CMS, SEO & Telemetry** | `▰▰▰▰▰` | WordPress, Astra, Elementor, Custom CSS, Technical/On-Page SEO, Core Web Vitals, GA4 & GSC |
+| **CS Fundamentals & Agile** | `▰▰▰▰▱` | Data Structures & Algorithms, OOP, DBMS, OS, Git Branching, Pull Requests & Code Reviews |
+
+---
+
+### `04` · Featured Projects
+
+<details open>
+<summary><b>🤖 AI Story Generator</b> — React.js · Vite · OpenAI &amp; Gemini AI · Node.js · MongoDB</summary>
 <br/>
 
-| Layer | Technologies & Capabilities |
+Full-stack AI narrative generation platform integrating multi-model LLMs with user authentication, prompt orchestration, and credit tracking.
+
+| Metric | Details |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux_Toolkit-593D88?style=flat-square&logo=redux&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0B1221?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Backend & Auth** | ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-18181B?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=JSON%20web%20tokens&logoColor=FB015B) ![REST](https://img.shields.io/badge/REST_APIs-3877FF?style=flat-square&logo=fastapi&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) |
-| **AI, CMS & SEO** | ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white) ![GA4](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![GSC](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white) |
-| **Tools & Cloud** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
+| **Architecture** | React + Vite + Tailwind frontend backed by Node.js/Express & MongoDB |
+| **AI & Security** | Dual OpenAI & Google Gemini API integration with Clerk Auth & JWT-protected routes |
+| **Performance** | Lazy loading, code splitting & asset optimization for smooth interactive generation |
+
+🔗 [GitHub Repo](https://github.com/rohit221952/ai-story-generator) · [Live Demo](https://ai-story-generator.netlify.app/)
+
+</details>
+
+<details open>
+<summary><b>🛒 E-Commerce Store — Sporting Goods</b> — MERN Stack · Redux Toolkit · JWT</summary>
+<br/>
+
+Production-ready full-stack e-commerce application engineered from scratch with dynamic catalog filtering, synchronized cart math, and secure order workflows.
+
+| Metric | Details |
+| :--- | :--- |
+| **Backend Scale** | 10+ RESTful Express & Mongoose endpoints for products, users, cart, and order history |
+| **State & UX** | Redux Toolkit global store for instant search, category filtering & real-time cart sync |
+| **Security** | JWT authentication, bcrypt password hashing & role-based route protection |
+
+🔗 [GitHub Repo](https://github.com/rohit221952/sporting-goods-ecommerce) · [Live Demo](https://sporting-goods.netlify.app/)
+
+</details>
+
+<details>
+<summary><b>🚀 Interactive Cosmic Portfolio</b> — React · TypeScript · Framer Motion · Express</summary>
+<br/>
+
+Custom-engineered personal portfolio featuring interactive 3D canvas visuals, Framer Motion transitions, Node/Express contact API, and automated PDF resume generation.
+
+| Metric | Details |
+| :--- | :--- |
+| **Frontend** | React 18, TypeScript, Tailwind CSS, Framer Motion, custom 3D `NetworkSphere` |
+| **Tooling** | Express backend API (`/api/contact`) + custom Node.js PDF resume generator script |
+
+🔗 [GitHub Repo](https://github.com/rohit221952/rohit-portfolio)
+
+</details>
+
+<details>
+<summary><b>🌐 VPN Expert Guide (Live Platform)</b> — WordPress · Astra · Elementor · Technical SEO</summary>
+<br/>
+
+High-authority content publishing platform built and scaled with structured internal linking, custom layouts, and search telemetry.
+
+| Metric | Details |
+| :--- | :--- |
+| **Content Scale** | Built & managed 92+ long-form blog posts with custom mega menus, headers & footers |
+| **SEO & Speed** | Schema markup, Core Web Vitals optimization, GA4 & Google Search Console monitoring |
+
+🔗 [Visit Live Website](https://vpnexpertguide.com)
+
+</details>
 
 ---
 
-### `03` · Featured Projects
+### `05` · Experience & Education Timeline
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 AI Story Generator</h4>
-      <p>Full-stack AI narrative platform integrating <b>OpenAI &amp; Google Gemini APIs</b> with Clerk Auth, custom JWT-protected Express routes, and MongoDB credit/session tracking.</p>
-      <p>
-        <code>React.js</code> · <code>Vite</code> · <code>Tailwind</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>Gemini AI</code>
-      </p>
-      <p>
-        <a href="https://ai-story-generator.netlify.app/" target="_blank">🌐 Live Demo</a> &nbsp;|&nbsp;
-        <a href="https://github.com/rohit221952/ai-story-generator" target="_blank">📂 Source Code</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛒 E-Commerce Store — Sporting Goods</h4>
-      <p>Production-ready <b>MERN</b> retail platform featuring 10+ RESTful endpoints, <b>Redux Toolkit</b> synchronized cart &amp; filtering, and role-based JWT checkout middleware.</p>
-      <p>
-        <code>React.js</code> · <code>Redux Toolkit</code> · <code>Express.js</code> · <code>Mongoose</code> · <code>JWT</code>
-      </p>
-      <p>
-        <a href="https://sporting-goods.netlify.app/" target="_blank">🌐 Live Demo</a> &nbsp;|&nbsp;
-        <a href="https://github.com/rohit221952/sporting-goods-ecommerce" target="_blank">📂 Source Code</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🚀 Developer Portfolio (Cosmic UI)</h4>
-      <p>Interactive full-stack portfolio built with React, TypeScript, Framer Motion, custom 3D Network Sphere, Express contact API, and automated PDF resume builder.</p>
-      <p>
-        <code>React</code> · <code>TypeScript</code> · <code>Framer Motion</code> · <code>Tailwind</code> · <code>Express</code>
-      </p>
-      <p>
-        <a href="https://github.com/rohit221952/rohit-portfolio" target="_blank">📂 Source Code</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 VPN Expert Guide (Live Platform)</h4>
-      <p>High-authority WordPress publishing platform with custom mega menus, Astra &amp; Elementor layouts, schema markup, internal linking architecture, and GA4/GSC telemetry.</p>
-      <p>
-        <code>WordPress</code> · <code>Astra</code> · <code>Elementor</code> · <code>Custom CSS</code> · <code>Technical SEO</code>
-      </p>
-      <p>
-        <a href="https://vpnexpertguide.com" target="_blank">🌐 Visit Live Site</a>
-      </p>
-    </td>
-  </tr>
-</table>
+| Timeline | Role & Organization | Highlights |
+| :--- | :--- | :--- |
+| **Oct 2026 – Present** | **Software Developer Trainee** · *Techugo* (`Noida`) | Building client-facing web/app features with React, Node & REST APIs in agile sprints & code reviews |
+| **Apr 2026 – Oct 2026** | **WordPress Developer & SEO Executive** · *True Technologies* | Managed 92+ post WordPress site (Astra/Elementor/CSS), technical SEO, Core Web Vitals, GA4 & GSC |
+| **Aug 2025 – Mar 2026** | **MERN Stack Developer Trainee** · *QSpiders, Noida* | Intensive full-stack certification: MongoDB, Express, React, Node, JWT auth & Redux Toolkit |
+| **Graduated Jun 2025** | **B.Tech (Computer Science & Engineering)** · *KIT, Kanpur* | Core CS fundamentals: DSA, OOP, DBMS, Operating Systems, Computer Networks & Software Engineering |
 
 ---
 
-### `04` · Career & Education Timeline
+### `06` · GitHub Analytics
 
-```text
-2026 - Present │ 💼 Software Developer Trainee @ Techugo (Noida, India)
-               │    ↳ Joined 21 Oct 2026 · MERN Stack, Agile Sprints, Code Reviews
-               │
-2026 (Apr–Oct) │ 🌐 WordPress Developer & SEO Executive @ True Technologies
-               │    ↳ Astra, Elementor, Technical SEO, Core Web Vitals, GA4 & GSC
-               │
-2025 - 2026    │ ⚡ MERN Stack Developer Trainee @ QSpiders, Noida
-               │    ↳ Full-Stack Web Development Certification, REST APIs, Redux, JWT
-               │
-2021 - 2025    │ 🎓 B.Tech (Computer Science & Engineering) @ KIT, Kanpur
-               │    ↳ DSA, DBMS, OS, Computer Networks & Software Engineering
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=rohit221952&show_icons=true&hide_border=true&bg_color=060B19&title_color=25D9FF&icon_color=3877FF&text_color=C9D1D9&ring_color=25D9FF" alt="Rohit GitHub Stats" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rohit221952&hide_border=true&background=060B19&stroke=1E293B&ring=25D9FF&fire=3877FF&currStreakLabel=25D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=C9D1D9&dates=8B949E" alt="Rohit GitHub Streak" />
+
+<br/>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rohit221952&layout=compact&hide_border=true&bg_color=060B19&title_color=25D9FF&text_color=C9D1D9" alt="Top Languages" />
+
+</div>
+
+---
+
+### `07` · Activity Graph & Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph-nine-beta.vercel.app/graph?username=rohit221952&bg_color=060B19&color=25D9FF&line=3877FF&point=FFFFFF&area=true&area_color=3877FF&hide_border=true" alt="Rohit Activity Graph" />
+
+<br/>
+
+<!-- Note: Works after adding .github/workflows/snake.yml in your ROHIT221952 profile repo -->
+<img width="100%" src="https://raw.githubusercontent.com/rohit221952/rohit221952/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+
+### `08` · Current Focus
+
+```yaml
+current_focus:
+  working_at: "Techugo — Software Developer Trainee"
+  building:
+    - Production React.js & Node.js features in sprint cycles
+    - Clean, reusable UI systems & well-structured REST APIs
+  sharpening:
+    - System design, TypeScript patterns & backend scalability
+    - Data Structures, Algorithms & AI/LLM integrations
+  open_to:
+    - Engineering networking & code discussions
+    - Open-source contributions & tech collaborations
 ```
 
 ---
 
-### `05` · GitHub Analytics
-
-<div align="center">
-
-<p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rohit221952&show_icons=true&hide_border=true&bg_color=070D19&title_color=25D9FF&icon_color=3877FF&text_color=C9D1D9&ring_color=25D9FF" alt="Rohit's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit221952&layout=compact&hide_border=true&bg_color=070D19&title_color=25D9FF&text_color=C9D1D9" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=rohit221952&theme=tokyonight&hide_border=true&background=070D19&stroke=1E293B&ring=25D9FF&fire=3877FF&currStreakLabel=25D9FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-</p>
-
-<p>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohit221952&bg_color=070D19&color=25D9FF&line=3877FF&point=FFFFFF&area=true&area_color=3877FF&hide_border=true" alt="Contribution Graph" />
-</p>
-
-</div>
-
----
-
-### `06` · Let's Connect
+### `09` · Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/rohitkumar88966/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-060B19?style=for-the-badge&logo=linkedin&logoColor=25D9FF&labelColor=0F172A&color=3877FF" alt="LinkedIn" />
 </a>
 <a href="mailto:rohitkumar10eng@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-rohitkumar10eng%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-rohitkumar10eng%40gmail.com-060B19?style=for-the-badge&logo=gmail&logoColor=25D9FF&labelColor=0F172A&color=25D9FF" alt="Email" />
 </a>
-<a href="https://github.com/rohit221952?tab=repositories" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+<a href="https://github.com/rohit221952" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-rohit221952-060B19?style=for-the-badge&logo=github&logoColor=985CFF&labelColor=0F172A&color=985CFF" alt="GitHub" />
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030610,50:3877FF,100:25D9FF&height=110&section=footer" alt="Footer Wave" />
+*"Build with clarity, optimize for speed, ship with pride."*
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060B19,50:1D4ED8,100:25D9FF&height=120&section=footer" alt="Footer Wave" />
